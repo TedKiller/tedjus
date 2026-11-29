@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "precedentes-oficiais-br": {
+      "command": "python",
+      "args": [
+        "./mcp-servers/precedentes-oficiais-br/server.py"
+      ]
+    }
+  }
+}

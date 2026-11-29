@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0.0",
+  "ecosystem": "tedjus",
+  "version": "1.0.0",
+  "repository": "https://github.com/TedKiller/tedjus",
+  "license": "MIT",
+  "targets": ["antigravity", "claude-code", "claude-desktop"],
+  "modules": [
+    {
+      "id": "juridico-justica",
+      "name": "Módulo Jurídico, Advocacia e Justiça",
+      "skills": [
+        "advocacia-geral-estrategia",
+        "redator-pecas-juridicas",
+        "base-precedentes-reais"
+      ],
+      "mcpServers": [
+        "precedentes-oficiais-br",
+        "garimpo",
+        "leis",
+        "juridico-brasil"
+      ]
+    },
+    {
+      "id": "inteligencia-produtividade",
+      "name": "Módulo de Inteligência, Memória e Produtividade",
+      "skills": [
+        "memoria-aprendizado-continuo",
+        "gestao-tarefas-prazos",
+        "agenda-calendarios"
+      ],
+      "mcpServers": [
+        "gcalendar (OAuth Antigravity / .ics offline)"
+      ]
+    },
+    {
+      "id": "automacao-web",
+      "name": "Módulo de Automação, Bots e Design Web",
+      "skills": [
+        "bots-automacao",
+        "design-criacao-web"
+      ],
+      "mcpServers": []
+    }
+  ],
+  "requirements": {
+    "python": ">=3.10 (recomendado >=3.12 para leis-mcp)",
+    "node": ">=22.13 (para garimpo-mcp via npx)",
+    "uvx": "Opcional/recomendado para leis-mcp e mcp-juridico-brasil"
+  }
+}

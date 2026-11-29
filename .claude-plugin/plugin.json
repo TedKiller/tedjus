@@ -1,0 +1,23 @@
+{
+  "name": "tedjus",
+  "description": "Ecossistema modular universal (Skills SKILL.md + Servidores MCP + Scripts) para Advocacia Brasileira, Precedentes Reais, Memória Contínua, Tarefas/Prazos, Agenda, Bots de Automação e Design Web.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jheison Douglas Souto (TedKiller)",
+    "url": "https://github.com/TedKiller"
+  },
+  "homepage": "https://github.com/TedKiller/tedjus",
+  "repository": "https://github.com/TedKiller/tedjus",
+  "license": "MIT",
+  "keywords": [
+    "legaltech",
+    "direito-brasileiro",
+    "mcp",
+    "skills",
+    "datajud",
+    "djen",
+    "claude-code",
+    "antigravity"
+  ],
+  "skills": "./skills/"
+}

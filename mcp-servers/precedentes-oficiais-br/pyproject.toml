@@ -1,0 +1,8 @@
+[project]
+name = "precedentes-oficiais-br"
+version = "1.0.0"
+description = "Servidor MCP stdio (zero dependências externas) para consulta real ao LexML SRU, DataJud CNJ e DJEN/Comunica PJe."
+requires-python = ">=3.10"
+
+[project.scripts]
+precedentes-oficiais-br = "server:main"

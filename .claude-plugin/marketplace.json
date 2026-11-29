@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tedjus",
+  "description": "Ecossistema modular Ted JUS para Advocacia Brasileira, Precedentes Reais, Memória, Tarefas, Agenda, Bots e Design Web.",
+  "owner": {
+    "name": "Jheison Douglas Souto (TedKiller)",
+    "url": "https://github.com/TedKiller"
+  },
+  "plugins": [
+    {
+      "name": "tedjus",
+      "description": "8 skills (SKILL.md) + servidor MCP precedentes-oficiais-br + scripts de memória, prazos CPC/CPP e agenda .ics.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/TedKiller/tedjus"
+    }
+  ]
+}

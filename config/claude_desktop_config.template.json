@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "precedentes-oficiais-br": {
+      "command": "python3",
+      "args": [
+        "/CAMINHO/ABSOLUTO/PARA/tedjus/mcp-servers/precedentes-oficiais-br/server.py"
+      ],
+      "env": {
+        "DATAJUD_API_KEY": ""
+      }
+    },
+    "garimpo": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "garimpo-mcp"
+      ]
+    },
+    "leis": {
+      "command": "uvx",
+      "args": [
+        "leis-mcp",
+        "serve"
+      ]
+    },
+    "juridico-brasil": {
+      "command": "uvx",
+      "args": [
+        "mcp-juridico-brasil"
+      ]
+    }
+  }
+}

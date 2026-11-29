@@ -1,0 +1,17 @@
+{
+  "name": "tedjus",
+  "displayName": "Ted JUS — Ecossistema Jurídico, Produtividade, Bots & Web",
+  "version": "1.0.0",
+  "description": "Ecossistema modular universal (Antigravity + Claude Code + Claude Desktop) com 8 skills (SKILL.md), servidor MCP de fontes oficiais brasileiras (LexML, DataJud CNJ, DJEN) e integração com garimpo-mcp, leis-mcp e juridico-brasil.",
+  "author": {
+    "name": "Jheison Douglas Souto (TedKiller)",
+    "url": "https://github.com/TedKiller"
+  },
+  "homepage": "https://github.com/TedKiller/tedjus",
+  "repository": "https://github.com/TedKiller/tedjus",
+  "suggestedPrompts": [
+    "Consulte precedentes reais no Garimpo e Leis MCP e redija uma petição inicial com base exclusivamente em fontes verificadas",
+    "Calcule os prazos processuais da intimação pelo CPC, registre a tarefa P0 e gere o lembrete para a agenda",
+    "Projete um bot de monitoramento no DJEN com webhook seguro e gere um painel HTML5 responsivo"
+  ]
+}
