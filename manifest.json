@@ -1,46 +1,43 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "ecosystem": "tedjus",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "repository": "https://github.com/TedKiller/tedjus",
-  "license": "MIT",
+  "licenses": ["MIT", "Apache-2.0", "CC-BY-4.0"],
+  "counts": {
+    "coreEcosystemSkills": 8,
+    "brazilianLawSkills": 25,
+    "claudeForLegalSkills": 150,
+    "totalSkills": 183,
+    "totalAgents": 10,
+    "totalProfiles": 12
+  },
   "targets": ["antigravity", "claude-code", "claude-desktop"],
   "modules": [
     {
-      "id": "juridico-justica",
-      "name": "Módulo Jurídico, Advocacia e Justiça",
+      "id": "tedjus-core",
+      "name": "Núcleo Ted JUS (Advocacia, Peças, Precedentes Reais, Memória, Tarefas, Agenda, Bots & Web)",
       "skills": [
         "advocacia-geral-estrategia",
         "redator-pecas-juridicas",
-        "base-precedentes-reais"
-      ],
-      "mcpServers": [
-        "precedentes-oficiais-br",
-        "garimpo",
-        "leis",
-        "juridico-brasil"
-      ]
-    },
-    {
-      "id": "inteligencia-produtividade",
-      "name": "Módulo de Inteligência, Memória e Produtividade",
-      "skills": [
+        "base-precedentes-reais",
         "memoria-aprendizado-continuo",
         "gestao-tarefas-prazos",
-        "agenda-calendarios"
-      ],
-      "mcpServers": [
-        "gcalendar (OAuth Antigravity / .ics offline)"
-      ]
-    },
-    {
-      "id": "automacao-web",
-      "name": "Módulo de Automação, Bots e Design Web",
-      "skills": [
+        "agenda-calendarios",
         "bots-automacao",
         "design-criacao-web"
       ],
-      "mcpServers": []
+      "mcpServers": ["precedentes-oficiais-br", "garimpo", "leis", "juridico-brasil"]
+    },
+    {
+      "id": "direito-brasil",
+      "name": "Pacote Direito Brasileiro (Lex Intelligentia + Auditor Estratégico + DataJud/DJEN + Dosimetria Penal)",
+      "count": 25
+    },
+    {
+      "id": "claude-for-legal",
+      "name": "Pacote Anthropic claude-for-legal (12 Áreas Jurídicas + 10 Subagentes + 12 Perfis)",
+      "count": 150
     }
   ],
   "requirements": {

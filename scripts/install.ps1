@@ -1,4 +1,4 @@
-﻿param(
+param(
   [switch]$Antigravity,
   [switch]$Claude,
   [switch]$All,

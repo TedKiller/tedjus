@@ -1,24 +1,26 @@
-# tedjus — Ecossistema Modular de Skills (`SKILL.md`) e Servidores MCP
+# tedjus — Ecossistema Jurídico Completo (183 Skills + MCP)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT%20%7C%20Apache--2.0%20%7C%20CC--BY--4.0-blue.svg)](LICENSE)
 
-Pacote universal e portátil para **Antigravity**, **Claude Code** e **Claude Desktop**, reunindo **8 skills especializadas (`SKILL.md`)**, **1 servidor MCP próprio de fontes jurídicas brasileiras (`precedentes-oficiais-br`)**, scripts de produtividade locais e integração opcional com servidores MCP comunitários (`garimpo-mcp`, `leis-mcp`, `mcp-juridico-brasil`).
+Pacote universal e portátil para **Antigravity**, **Claude Code** e **Claude Desktop**, reunindo **183 skills especializadas (`SKILL.md`)**, **10 subagentes**, **12 perfis jurídicos**, **1 servidor MCP próprio de fontes jurídicas brasileiras (`precedentes-oficiais-br`)**, scripts de produtividade locais e integração com servidores MCP comunitários (**`garimpo`**, **`leis`**, **`juridico-brasil`** e **`gcalendar`**).
 
 ---
 
-## Visão Geral dos Módulos
+## Visão Geral das 183 Skills & Módulos
 
-1. **Módulo Jurídico, Advocacia e Justiça (`skills/` + `mcp-servers/`)**
-   - **`advocacia-geral-estrategia`**: análise processual multirramo (Civil, Penal, Trabalhista, Tributário, Bancário, Constitucional, Administrativo, Empresarial e Processual), matriz probatória e revisão contratual.
-   - **`redator-pecas-juridicas`**: petições iniciais, contestações, recursos, pareceres e notificações extrajudiciais com qualificação forense e revisão de coerência.
-   - **`base-precedentes-reais` + MCP `precedentes-oficiais-br`**: pesquisa verificável com regra estrita anti-alucinação em APIs oficiais (**DataJud/CNJ**, **DJEN/Comunica PJe**, **LexML SRU**, portais **STF/STJ/TST/TRFs/TJs/Planalto** e validação matemática CNJ Módulo 97).
-2. **Módulo de Inteligência, Memória e Produtividade**
-   - **`memoria-aprendizado-continuo`** (`scripts/memory_store.py`): armazenamento persistente JSONL de preferências, padrões redacionais, histórico de casos e erros evitados.
-   - **`gestao-tarefas-prazos`** (`scripts/task_manager.py`): tarefas `P0`–`P3`, checklists e cálculo determinístico de prazos (`CPC_DIAS_UTEIS`, `CLT_DIAS_UTEIS`, `CPP_DIAS_CORRIDOS`).
-   - **`agenda-calendarios`** (`scripts/ics_helper.py`): integração com plugin/OAuth Google Calendar (`gcalendar`) e geração offline `.ics` RFC 5545.
-3. **Módulo de Automação e Web**
-   - **`bots-automacao`**: arquitetura segura de bots Telegram/Discord, webhooks HMAC, filas e polling de diários oficiais.
-   - **`design-criacao-web`**: UI/UX, acessibilidade WCAG AA/AAA, HTML5/CSS3/JS autocontido ou React/Tailwind.
+1. **Núcleo Ted JUS (`8 skills`) — Advocacia, Precedentes, Produtividade, Bots & Web:**
+   - `advocacia-geral-estrategia` · `redator-pecas-juridicas` · `base-precedentes-reais`
+   - `memoria-aprendizado-continuo` (`scripts/memory_store.py`) · `gestao-tarefas-prazos` (`scripts/task_manager.py`) · `agenda-calendarios` (`scripts/ics_helper.py` + `gcalendar`)
+   - `bots-automacao` · `design-criacao-web`
+2. **Pacote Direito Brasileiro (`25 skills`):**
+   - **21 skills** de `ma-serra/lex-intelligentia-skills` (MIT): `peticao-analyzer`, `sentenca-judicial-br`, `jurisprudencia-miner`, `tese-juridica-validator`, `contrato-analyzer-br`, `calculadora-processual`, `checklist-saneamento`, `audiencia-analyzer`, `dje-monitor`, `despacho-generator`, etc.
+   - **`auditor-estrategico-juridico`** (`pizaniadv`, CC BY 4.0): auditoria pré-redacional com matriz probatória.
+   - **`datajud` & `djen`** (`rvsanches`, MIT): conhecimento de produção DataJud/Comunica PJe.
+   - **`direito-penal-dosimetria-e-acordaos-br`** (MIT): dosimetria trifásica (arts. 59–68 CP + Súmulas STJ) e análise de votos/acórdãos conectada aos MCPs reais.
+3. **Pacote `claude-for-legal` (`150 skills` + `10 subagentes` + `12 perfis`, Apache-2.0):**
+   - Cobertura completa das 12 áreas jurídicas (`commercial-legal`, `litigation-legal`, `employment-legal`, `corporate-legal`, `ip-legal`, `privacy-legal`, `ai-governance-legal`, `regulatory-legal`, `product-legal`, `legal-clinic`, `law-student`, `legal-builder-hub`).
+4. **Servidor MCP Próprio (`mcp-servers/precedentes-oficiais-br/server.py`):**
+   - 5 ferramentas com regra anti-alucinação: `buscar_lexml_sru`, `consultar_datajud_processo`, `consultar_comunica_djen`, `gerar_links_oficiais_tribunais`, `validar_numero_cnj_e_citacao`.
 
 ---
 
@@ -55,7 +57,7 @@ git clone https://github.com/TedKiller/tedjus.git && cd tedjus && chmod +x scrip
 - Para sincronizar agendas com sua conta Google no Antigravity, instale o plugin oficial **Google Calendar** (`gcalendar`) no Plugins Manager e conclua o login OAuth.
 
 ### No Claude Code / Claude Desktop
-- **Via instalador automático:** copia as 8 skills para `~/.claude/skills/` e registra `mcpServers` em `~/.claude.json` e `claude_desktop_config.json` (sem sobrescrever entradas existentes).
+- **Via instalador automático:** copia as 183 skills para `~/.claude/skills/` (e os 10 subagentes para `~/.claude/agents/`) e registra `mcpServers` em `~/.claude.json` e `claude_desktop_config.json` (sem sobrescrever entradas existentes).
 - **Via Marketplace de Plugins no Claude Code:**
   ```text
   /plugin marketplace add TedKiller/tedjus

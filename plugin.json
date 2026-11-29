@@ -1,8 +1,8 @@
 {
   "name": "tedjus",
-  "displayName": "Ted JUS — Ecossistema Jurídico, Produtividade, Bots & Web",
-  "version": "1.0.0",
-  "description": "Ecossistema modular universal (Antigravity + Claude Code + Claude Desktop) com 8 skills (SKILL.md), servidor MCP de fontes oficiais brasileiras (LexML, DataJud CNJ, DJEN) e integração com garimpo-mcp, leis-mcp e juridico-brasil.",
+  "displayName": "Ted JUS — Ecossistema Jurídico Completo (183 Skills + MCP)",
+  "version": "1.1.0",
+  "description": "Ecossistema modular universal (Antigravity + Claude Code + Claude Desktop) com 183 skills jurídicas e operacionais (8 core Ted JUS + 25 Direito Brasileiro + 150 claude-for-legal), 10 subagentes, 12 perfis, servidor MCP de fontes oficiais brasileiras (LexML, DataJud CNJ, DJEN) e integração com garimpo-mcp, leis-mcp e juridico-brasil.",
   "author": {
     "name": "Jheison Douglas Souto (TedKiller)",
     "url": "https://github.com/TedKiller"
@@ -11,7 +11,7 @@
   "repository": "https://github.com/TedKiller/tedjus",
   "suggestedPrompts": [
     "Consulte precedentes reais no Garimpo e Leis MCP e redija uma petição inicial com base exclusivamente em fontes verificadas",
-    "Calcule os prazos processuais da intimação pelo CPC, registre a tarefa P0 e gere o lembrete para a agenda",
-    "Projete um bot de monitoramento no DJEN com webhook seguro e gere um painel HTML5 responsivo"
+    "Audite esta sentença penal pelas 3 fases da dosimetria (art. 59 e 68 CP) ou revise este contrato contra o playbook jurídico",
+    "Calcule os prazos processuais da intimação pelo CPC, registre a tarefa P0 e gere o lembrete para a agenda"
   ]
 }

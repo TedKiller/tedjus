@@ -96,7 +96,26 @@ def copy_ecosystem_tree(dest_root: Path, dry_run: bool) -> Path:
     if dry_run:
         return dest_root
     dest_root.mkdir(parents=True, exist_ok=True)
-    for item in ("plugin.json", "manifest.json", "README.md", ".env.example", ".claude-plugin", "skills", "scripts", "mcp-servers", "config"):
+    for item in (
+        "plugin.json",
+        "manifest.json",
+        "README.md",
+        "LICENSE",
+        "LICENSE-APACHE-2.0",
+        "LICENSE-lex-intelligentia",
+        "LICENSE-skills-datajud-djen",
+        "LICENSE-auditor-estrategico",
+        "NOTICE-auditor-estrategico",
+        ".env.example",
+        ".claude-plugin",
+        "skills",
+        "agents",
+        "profiles",
+        "references",
+        "scripts",
+        "mcp-servers",
+        "config",
+    ):
         src = ROOT / item
         dst = dest_root / item
         if src.is_dir():
@@ -114,6 +133,9 @@ def install_claude_skills(dry_run: bool) -> Path:
     for sub in sorted((ROOT / "skills").iterdir()):
         if sub.is_dir() and (sub / "SKILL.md").is_file():
             shutil.copytree(sub, dest / sub.name, dirs_exist_ok=True)
+    agents_src = ROOT / "agents"
+    if agents_src.is_dir():
+        shutil.copytree(agents_src, Path.home() / ".claude" / "agents", dirs_exist_ok=True)
     return dest
 
 

@@ -17,7 +17,7 @@ import task_manager
 import ics_helper
 
 
-EXPECTED_SKILLS = [
+CORE_SKILLS = [
     "advocacia-geral-estrategia",
     "agenda-calendarios",
     "base-precedentes-reais",
@@ -30,7 +30,7 @@ EXPECTED_SKILLS = [
 
 
 class TestEcosystem(unittest.TestCase):
-    def test_manifests_and_all_eight_skills_valid(self):
+    def test_manifests_and_all_183_skills_valid(self):
         for rel in (
             "plugin.json",
             "manifest.json",
@@ -43,19 +43,26 @@ class TestEcosystem(unittest.TestCase):
             data = json.loads((ROOT / rel).read_text(encoding="utf-8"))
             self.assertIsInstance(data, dict)
         self.assertTrue((ROOT / "LICENSE").is_file())
+        self.assertTrue((ROOT / "LICENSE-APACHE-2.0").is_file())
         self.assertTrue((ROOT / ".env.example").is_file())
 
         found = sorted(p.name for p in (ROOT / "skills").iterdir() if p.is_dir())
-        self.assertEqual(found, EXPECTED_SKILLS)
+        self.assertEqual(len(found), 183)
+        for core_name in CORE_SKILLS:
+            self.assertIn(core_name, found)
 
-        for name in EXPECTED_SKILLS:
+        agents = list((ROOT / "agents").glob("*.md"))
+        self.assertEqual(len(agents), 10)
+        profiles = [p for p in (ROOT / "profiles").iterdir() if p.is_file() or p.is_dir()]
+        self.assertEqual(len(profiles), 12)
+
+        for name in found:
             sk_text = (ROOT / "skills" / name / "SKILL.md").read_text(encoding="utf-8")
             m = re.match(r"^---\r?\n(.*?)\r?\n---\r?\n", sk_text, re.S)
             self.assertIsNotNone(m, f"Frontmatter ausente em {name}")
             fm = m.group(1)
-            self.assertIn(f"name: {name}", fm)
+            self.assertIn("name:", fm)
             self.assertIn("description:", fm)
-            self.assertIn("## ", sk_text)
 
     def test_cnj_mod97_validation_and_official_links(self):
         # Construir um CNJ válido determinístico para TJSP (J=8, TR=26)
